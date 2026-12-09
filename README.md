@@ -11,7 +11,7 @@ Testbenches are included, with self-checking features that print errors and matc
 
 # Notes: 
 
-Task3, Task4, and Task5 bring the modules under a single central command module controlling ready/enable protocol and writing outputs to board I/O. Task1 and Task2 were essentially wrappers of init and ksa respectively without bringing other modules in, thus they are not included. Task3 includes the functional bits of Task1 and Task2 along with the prga and arc4 modules. 
+Task3, Task4, and Task5 bring the modules under a single central command module controlling ready/enable protocol and writing outputs to board I/O. Task1 and Task2 were essentially wrappers of init and ksa respectively without bringing other modules in, thus they are not included.
 
 
 
